@@ -39,9 +39,9 @@ A user knows nothing on first use. They need clear on-screen hints and ready acc
 
 When a user meets a similar function, it should work the same way as before — **or** the UI must say **how and why** it differs. Silent inconsistency is a defect. Exemplars generalise to all parallels.
 
-### P3 — Controls near need; minimise scroll
+### P3 — Controls and information near need; minimise scroll
 
-Put controls where they are needed. For long content, **duplicate** critical controls (e.g. Save above and below) so the user does not hunt or scroll blindly. Same action, same label.
+Put controls where they are needed, and keep information with the thing it is about: details specific to a record sit with that record's own details, ahead of general or related information. For long content, **duplicate** critical controls (e.g. Save above and below) so the user does not hunt or scroll blindly. Same action, same label.
 
 ### P4 — No silent failure; honest errors
 
@@ -57,11 +57,15 @@ A user learns through consistency and then needs less help. Help must **stay ava
 
 ### P7 — Compact UI; clear borders; clear state
 
-**Screen space is precious.** Principles exist because they matter in the live product. They are important, not rigid laws: they can conflict with each other; if you would bend or compromise one, discuss it with the owner first. Use the minimum space that still works. Border functions clearly so actions and regions separate. Do not spend space on redundant titles, banners, buttons, or “helpful” chrome that repeats what the control already is or that belongs in a discussion with the owner, not on the page. Display **state changes** clearly.
+**Screen space is precious, above all on a phone.** Principles exist because they matter in the live product. They are important, not rigid laws: they can conflict with each other; if you would bend or compromise one, discuss it with the owner first. Use the minimum space that still works. Border functions clearly so actions and regions separate. Do not spend space on redundant titles, banners, buttons, or “helpful” chrome that repeats what the control already is or that belongs in a discussion with the owner, not on the page. Display **state changes** clearly.
 
 ### P8 — Constraints and edge cases are declared behaviour
 
 Where settings can conflict, or a pattern can produce invalid/hidden outcomes, the product must **define**, **enforce**, and **explain** what happens — not skip silently. (Product hierarchy states the concrete numbers and fall-through answers.)
+
+### P9 — Show personal details only as far as the task needs
+
+Display contact details and other personal data only to the extent the screen's job requires. Where someone only needs to recognise a value (is this my email?), show a masked hint rather than the whole thing.
 
 ---
 
@@ -99,6 +103,9 @@ Each rule: **principle** it serves → **interpretation** (generic practice). Pr
 | **R14** | P7 | Default: **no cards**. Cards only as the interaction container. Border panes to separate jobs — no vague extra chrome. |
 | **R15** | P7 | One job per section: one purpose, one headline, usually one short supporting line. No redundant summary that repeats the lead. |
 | **R16** | P7 | Expandable panes: caret/triangle on the title; do not waste a second “Add …” control when the body already provides add (see **R25**). |
+| **R38** | P7 | **Label and value on one line.** A short label (one or a few words) never takes a whole line with its value on the next. Put them side by side and tell them apart by styling: label muted or bold, value plain. Applies to headings over a single short value too. |
+| **R39** | P3 | **Group like with like.** Information about one record (status, contact, sign-in, identifiers) sits in that record's own block, not after lists of related or system-wide information further down the page. |
+| **R40** | P1, P3 | **Help sits beside what it explains.** A help link or "?" goes immediately after the label or control it explains, never pushed to the far edge of a row or into a footer where it isn't seen. |
 | **R17** | P3 | Sticky context that identifies columns/sections stays visible while the body scrolls (e.g. day headings over a grid). Do not trap sticky headers inside overflow that scrolls them away. |
 
 ### Honesty, constraints, edges — P4, P8
@@ -110,6 +117,7 @@ Each rule: **principle** it serves → **interpretation** (generic practice). Pr
 | **R20** | P4 | Errors name the problem and the next step; hierarchy records codes/logs/remedies when the product has them. |
 | **R21** | P4, P8 | Impossible combinations of settings are rejected with a clear message (e.g. one quantity must divide another evenly — product states the fields). |
 | **R22** | P8 | Patterns that can hit invalid/hidden days or slots need a **stated** fall-through (product hierarchy defines which); never silent omit without a rule. |
+| **R41** | P9 | **Masked contact details.** Where a screen only needs someone to recognise their own email or phone, show a hint: first character, stars, then the domain (for example `s•••••@gmail.com`). Show the full value only where the task is to use or edit it. |
 | **R23** | P4, P7 | Sparse views may hide empty rows/columns; offer **Show all…** and mark gaps so omission is visible. Horizontal overflow must not hide controls with no cue that more exists off-screen. |
 
 ### Colour and state — P5, P7
@@ -207,6 +215,8 @@ Re-read **§1–§3**. Then:
 - [ ] Colour/state honest; legend if needed (**R24–R28**)  
 - [ ] Help available but not dominating return visits (**P6**)  
 - [ ] Compact; no redundant Add chrome when first row adds (**R29–R30**)  
+- [ ] No whole line spent on a short label; record-specific details grouped with the record; help beside what it explains (**R38–R40**)  
+- [ ] Personal details masked where only recognition is needed (**P9 / R41**)  
 - [ ] Hierarchy updated (full strings, tooltips, errors, product edges)  
 - [ ] Desktop and narrow widths; no silent off-screen controls (**R23**)  
 
