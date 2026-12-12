@@ -135,6 +135,7 @@ Each rule: **principle** it serves → **interpretation** (generic practice). Pr
 | Rule | Principle | Interpretation |
 |------|-----------|----------------|
 | **R29** | P2, P7 | **Standing:** when a table’s **first row** adds a new entry, the **first field’s placeholder** is **Add new…** (agreed shorter form of “add new entry here”). Ask before any other wording. |
+| **R42** | P4 | **Placeholders never look like real data.** Show the format with obviously dummy values (for example `9999-9999-9999-9999`) or a prompt (`Town, for example Leeds`), never a plausible real value. Style placeholders lighter and italic so an empty field can't be mistaken for a filled one. |
 | **R30** | P7 | That first row **is** the add affordance — do not also spend a heading row on “Add …” + caret that adds no value. Blur/tab-out/explicit Add on mobile as the product defines. |
 | **R31** | P7 | Wide tables/grids: scroll inside the pane on small screens; column widths match content. |
 | **R32** | P7 | Overflow: expand-to-read / copy beats truncating important URLs/text with “…” alone. |
@@ -217,6 +218,7 @@ Re-read **§1–§3**. Then:
 - [ ] Compact; no redundant Add chrome when first row adds (**R29–R30**)  
 - [ ] No whole line spent on a short label; record-specific details grouped with the record; help beside what it explains (**R38–R40**)  
 - [ ] Personal details masked where only recognition is needed (**P9 / R41**)  
+- [ ] Placeholders obviously dummy and styled lighter than real values (**R42**)  
 - [ ] Hierarchy updated (full strings, tooltips, errors, product edges)  
 - [ ] Desktop and narrow widths; no silent off-screen controls (**R23**)  
 
