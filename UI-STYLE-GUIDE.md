@@ -63,9 +63,9 @@ A user learns through consistency and then needs less help. Help must **stay ava
 
 Where settings can conflict, or a pattern can produce invalid/hidden outcomes, the product must **define**, **enforce**, and **explain** what happens — not skip silently. (Product hierarchy states the concrete numbers and fall-through answers.)
 
-### P9 — Show personal details only as far as the task needs
+### P9 — Don't show someone's contact details to people who don't know them
 
-Display contact details and other personal data only to the extent the screen's job requires. Where someone only needs to recognise a value (is this my email?), show a masked hint rather than the whole thing.
+A person always sees their own email and phone in full. Someone who isn't known to be that person sees at most a masked hint, and only where they need to recognise the address.
 
 ---
 
@@ -103,7 +103,7 @@ Each rule: **principle** it serves → **interpretation** (generic practice). Pr
 | **R14** | P7 | Default: **no cards**. Cards only as the interaction container. Border panes to separate jobs — no vague extra chrome. |
 | **R15** | P7 | One job per section: one purpose, one headline, usually one short supporting line. No redundant summary that repeats the lead. |
 | **R16** | P7 | Expandable panes: caret/triangle on the title; do not waste a second “Add …” control when the body already provides add (see **R25**). |
-| **R38** | P7 | **Label and value on one line.** A short label (one or a few words) never takes a whole line with its value on the next. Put them side by side and tell them apart by styling: label muted or bold, value plain. Applies to headings over a single short value too. |
+| **R38** | P7 | **Don't waste screen space.** For example: a short label and its value share one line (`Town: Edinburgh`), told apart by styling, rather than the label taking a whole line with the value underneath. The same goes for any heading or prompt shorter than the line it occupies. |
 | **R39** | P3 | **Group like with like.** Information about one record (status, contact, sign-in, identifiers) sits in that record's own block, not after lists of related or system-wide information further down the page. |
 | **R40** | P1, P3 | **Help sits beside what it explains.** A help link or "?" goes immediately after the label or control it explains, never pushed to the far edge of a row or into a footer where it isn't seen. |
 | **R17** | P3 | Sticky context that identifies columns/sections stays visible while the body scrolls (e.g. day headings over a grid). Do not trap sticky headers inside overflow that scrolls them away. |
@@ -117,7 +117,7 @@ Each rule: **principle** it serves → **interpretation** (generic practice). Pr
 | **R20** | P4 | Errors name the problem and the next step; hierarchy records codes/logs/remedies when the product has them. |
 | **R21** | P4, P8 | Impossible combinations of settings are rejected with a clear message (e.g. one quantity must divide another evenly — product states the fields). |
 | **R22** | P8 | Patterns that can hit invalid/hidden days or slots need a **stated** fall-through (product hierarchy defines which); never silent omit without a rule. |
-| **R41** | P9 | **Masked contact details.** Where a screen only needs someone to recognise their own email or phone, show a hint: first character, stars, then the domain (for example `s•••••@gmail.com`). Show the full value only where the task is to use or edit it. |
+| **R41** | P9 | **Masked contact details.** Only where an address would otherwise be shown to someone not known to be its owner: show the first character, dots, then the domain (for example `s•••••@gmail.com`). The owner, signed in as themselves, sees it in full. |
 | **R23** | P4, P7 | Sparse views may hide empty rows/columns; offer **Show all…** and mark gaps so omission is visible. Horizontal overflow must not hide controls with no cue that more exists off-screen. |
 
 ### Colour and state — P5, P7
@@ -135,7 +135,7 @@ Each rule: **principle** it serves → **interpretation** (generic practice). Pr
 | Rule | Principle | Interpretation |
 |------|-----------|----------------|
 | **R29** | P2, P7 | **Standing:** when a table’s **first row** adds a new entry, the **first field’s placeholder** is **Add new…** (agreed shorter form of “add new entry here”). Ask before any other wording. |
-| **R42** | P4 | **Placeholders never look like real data.** Show the format with obviously dummy values (for example `9999-9999-9999-9999`) or a prompt (`Town, for example Leeds`), never a plausible real value. Style placeholders lighter and italic so an empty field can't be mistaken for a filled one. |
+| **R42** | P4 | **Placeholders never look like real data.** Show the format with obviously dummy values (for example `9999-9999-9999-9999`) or a prompt (`Town, for example London`), never a plausible real value. Style placeholders lighter and italic so an empty field can't be mistaken for a filled one. |
 | **R30** | P7 | That first row **is** the add affordance — do not also spend a heading row on “Add …” + caret that adds no value. Blur/tab-out/explicit Add on mobile as the product defines. |
 | **R31** | P7 | Wide tables/grids: scroll inside the pane on small screens; column widths match content. |
 | **R32** | P7 | Overflow: expand-to-read / copy beats truncating important URLs/text with “…” alone. |
