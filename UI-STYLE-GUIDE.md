@@ -106,6 +106,8 @@ Each rule: **principle** it serves → **interpretation** (generic practice). Pr
 | **R38** | P7 | **Don't waste screen space.** For example: a short label and its value share one line (`Town: Edinburgh`), told apart by styling, rather than the label taking a whole line with the value underneath. The same goes for any heading or prompt shorter than the line it occupies. |
 | **R39** | P3 | **Group like with like.** Information about one record (status, contact, sign-in, identifiers) sits in that record's own block, not after lists of related or system-wide information further down the page. |
 | **R40** | P1, P3 | **Help sits beside what it explains.** A help link or "?" goes immediately after the label or control it explains, never pushed to the far edge of a row or into a footer where it isn't seen. |
+| **R43** | P3, P7 | **Destructive buttons keep their distance.** Delete, remove and similar options are small, set apart from everyday buttons such as Edit or Save, and always ask "Are you sure?". On touch screens a finger lands easily on the wrong thing, so never put a destructive option next to one people press often. |
+| **R44** | P2, P4 | **The footer shows the build.** Every live app shows its build number in the footer (for example `Build 1.0.3`), and the same number is added to style-sheet and script addresses, so after a deploy anyone can confirm their browser has the new version. |
 | **R17** | P3 | Sticky context that identifies columns/sections stays visible while the body scrolls (e.g. day headings over a grid). Do not trap sticky headers inside overflow that scrolls them away. |
 
 ### Honesty, constraints, edges — P4, P8
@@ -218,6 +220,8 @@ Re-read **§1–§3**. Then:
 - [ ] Compact; no redundant Add chrome when first row adds (**R29–R30**)  
 - [ ] No whole line spent on a short label; record-specific details grouped with the record; help beside what it explains (**R38–R40**)  
 - [ ] Personal details masked where only recognition is needed (**P9 / R41**)  
+- [ ] Destructive options small, apart from everyday buttons, and confirmed (**R43**)  
+- [ ] Build number in the footer and on asset addresses (**R44**)  
 - [ ] Placeholders obviously dummy and styled lighter than real values (**R42**)  
 - [ ] Hierarchy updated (full strings, tooltips, errors, product edges)  
 - [ ] Desktop and narrow widths; no silent off-screen controls (**R23**)  
