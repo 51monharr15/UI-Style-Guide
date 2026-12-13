@@ -108,6 +108,7 @@ Each rule: **principle** it serves → **interpretation** (generic practice). Pr
 | **R40** | P1, P3 | **Help sits beside what it explains.** A help link or "?" goes immediately after the label or control it explains, never pushed to the far edge of a row or into a footer where it isn't seen. |
 | **R43** | P3, P7 | **Destructive buttons keep their distance.** Delete, remove and similar options are small, set apart from everyday buttons such as Edit or Save, and always ask "Are you sure?". On touch screens a finger lands easily on the wrong thing, so never put a destructive option next to one people press often. |
 | **R44** | P2, P4 | **The footer shows the build.** Every live app shows its build number in the footer (for example `Build 1.0.3`), and the same number is added to style-sheet and script addresses, so after a deploy anyone can confirm their browser has the new version. |
+| **R45** | P2 | **Same action, same name.** An action that does the same thing is labelled the same way everywhere (for example always "Add person", never "+ Person" in one place and "Add person" in another), in the same style. A different name or style is used only for a genuinely different action, so a difference always means something. |
 | **R17** | P3 | Sticky context that identifies columns/sections stays visible while the body scrolls (e.g. day headings over a grid). Do not trap sticky headers inside overflow that scrolls them away. |
 
 ### Honesty, constraints, edges — P4, P8
@@ -221,6 +222,7 @@ Re-read **§1–§3**. Then:
 - [ ] No whole line spent on a short label; record-specific details grouped with the record; help beside what it explains (**R38–R40**)  
 - [ ] Personal details masked where only recognition is needed (**P9 / R41**)  
 - [ ] Destructive options small, apart from everyday buttons, and confirmed (**R43**)  
+- [ ] Same action, same name and style everywhere; different names only for different actions (**R45**)  
 - [ ] Build number in the footer and on asset addresses (**R44**)  
 - [ ] Placeholders obviously dummy and styled lighter than real values (**R42**)  
 - [ ] Hierarchy updated (full strings, tooltips, errors, product edges)  
