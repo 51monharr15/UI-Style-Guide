@@ -111,6 +111,7 @@ Each rule: **principle** it serves → **interpretation** (generic practice). Pr
 | **R45** | P2 | **Same action, same name.** An action that does the same thing is labelled the same way everywhere (for example always "Add person", never "+ Person" in one place and "Add person" in another), in the same style. A different name or style is used only for a genuinely different action, so a difference always means something. |
 | **R46** | P2, P4 | **Links to other websites open in a new tab, and say so.** Links within the app open in the same tab. Links to other websites open in a new tab, are marked with ↗, and have the tooltip "Opens in a new tab", so nobody is surprised and their place in the app is kept. |
 | **R47** | P1, P6 | **Anything not obvious gets a tooltip.** Wherever a control, link, label or symbol isn't completely obvious, give it a short tooltip saying what it does or means. Tooltips cost almost nothing and remove a lot of uncertainty. |
+| **R48** | P3, P7 | **Long lists show what is in focus, with a consistent "Show more".** A list that can grow without limit (messages sent, claims, recent changes, finished to-do items) opens showing the latest 10 only. Below it, one control in the same form everywhere reads "Show [10] more", where 10 is a small number box the person can change; 0 means show everything. The number resets to 10 on each visit unless someone asks for it to be remembered. People can only deal with what is in front of them, so never open on the whole of a long list. |
 | **R17** | P3 | Sticky context that identifies columns/sections stays visible while the body scrolls (e.g. day headings over a grid). Do not trap sticky headers inside overflow that scrolls them away. |
 
 ### Honesty, constraints, edges — P4, P8
@@ -227,6 +228,7 @@ Re-read **§1–§3**. Then:
 - [ ] Same action, same name and style everywhere; different names only for different actions (**R45**)  
 - [ ] Outside links open in a new tab, marked ↗, with a tooltip (**R46**)  
 - [ ] Tooltips on anything not obvious (**R47**)  
+- [ ] Long lists open on the latest 10, with "Show [10] more" (0 = all) (**R48**)  
 - [ ] Build number in the footer and on asset addresses (**R44**)  
 - [ ] Placeholders obviously dummy and styled lighter than real values (**R42**)  
 - [ ] Hierarchy updated (full strings, tooltips, errors, product edges)  
